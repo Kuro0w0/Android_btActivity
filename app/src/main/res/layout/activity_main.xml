@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="60dp"
+        android:textSize="30sp"
+        android:text="Welcome"
+        />
+
+    <EditText
+        android:id="@+id/editTextText"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:paddingLeft="15dp"
+        android:layout_below="@+id/textView"
+        android:background="@drawable/editxt"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="30dp"
+        android:inputType="text"
+
+        android:hint="User Name" />
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:background="@drawable/editxt"
+        android:layout_below="@+id/editTextText"
+        android:layout_centerHorizontal="true"
+        android:inputType="text"
+        android:paddingLeft="15dp"
+        android:hint="Password" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/password"
+        android:layout_alignParentRight="true"
+        android:layout_marginEnd="60dp"
+        android:text="Forget Password?" />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textView2"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/button"
+        app:backgroundTint ="@null"
+        android:layout_margin="20dp"
+        android:text="Login" />
+
+
+</RelativeLayout>
